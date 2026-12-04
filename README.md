@@ -32,6 +32,7 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
 
 ➡️ When you want to **create a 2D or 3D asset for your game**.
 
+- [Almighty](https://almighty.you/) (Proprietary Studio + Open Source MIT Starters, Freemium): AI text-to-3D and photo-to-3D studio outputting textured GLB/STL models (pay-per-pack, no subscription) plus free local browser GLB/FBX/OBJ/USDZ/Mixamo converters and a keyless 3D MCP server.
 - [Scenario.com](https://www.scenario.com/) (Proprietary, Sign Up, Free): Generate assets such as textures, concept art, and background assets.
 - [Charmed Tilemap Generator](https://github.com/charmed-ai/tilemapgen) (Open Source, Free): Generate tilemaps for 2D levels.
 - [Prometheanai](https://www.prometheanai.com/?via=topaitools) (Proprietary, Sign Up, Freemuim): Artificial Intelligence that generates virtual worlds.
